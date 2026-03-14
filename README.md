@@ -15,6 +15,39 @@ cargo build --release
 ./target/release/donny path/to/file.md
 ```
 
+## Install
+
+Install the CLI into your user cargo bin:
+
+```bash
+cargo install --path . --force
+```
+
+Add the short alias command:
+
+```bash
+ln -sf ~/.cargo/bin/donny ~/.cargo/bin/dn
+```
+
+If `~/.cargo/bin` is not already on your `PATH`, add this to `~/.zshrc`:
+
+```bash
+export PATH="$HOME/.cargo/bin:$PATH"
+```
+
+Then reload your shell:
+
+```bash
+source ~/.zshrc
+```
+
+After that, both commands work:
+
+```bash
+donny README.md
+dn README.md
+```
+
 ## Controls
 
 - `q`, `Esc`, or `Ctrl+C`: quit
