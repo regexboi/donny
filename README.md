@@ -1,4 +1,7 @@
 # donny
+<p align="center">
+  <img src="https://810fh1z8xm.ufs.sh/f/0EUYIx36G3RZS3pfCckb7tJxHGqAU5u2prynkIX64MCWcFhL" width="300"/>
+</p>
 
 `donny` is a fast terminal markdown viewer written in Rust. It renders CommonMark with GitHub Flavored Markdown extensions into a scrollable TUI with headings, lists, blockquotes, tables, code fences, syntax highlighting, alerts, footnotes, and other common extensions.
 
